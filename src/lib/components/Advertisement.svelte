@@ -5,7 +5,7 @@
 <div class="ad">
     <p class="title">Advertisement</p>
     <div class="substitute-ad-container" in:fade>
-        <a class="substitute-ad" href="https://pyro.host/?ref=GEYS1ZIJ">
+        <a class="substitute-ad" href="https://pyro.host/r/skylar">
             <img src="/img/pyro_ad.png" alt="Use code GEYS1ZIJ on Pyro to support us on your first payment."/>
         </a>
     </div>
